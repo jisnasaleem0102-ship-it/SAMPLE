@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10090c">
+  <meta name="description" content="You are warmly invited to the Nikah of Jisna Saleem and Muhammed Bilal on October 18, 2026.">
+  <meta property="og:title" content="Jisna & Bilal — Nikah Invitation">
+  <meta property="og:description" content="With gratitude to Allah, we invite you to celebrate our Nikah — October 18, 2026.">
+  <meta property="og:image" content="assets/couple-hero.png">
+  <meta property="og:type" content="website">
+  <title>Jisna & Bilal — Nikah Invitation</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <div class="noise" aria-hidden="true"></div>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <section class="cover" id="cover" aria-label="Invitation cover">
+    <div class="cover-glow"></div>
+    <div class="cover-frame">
+      <div class="cover-kicker">Together with their families</div>
+      <div class="cover-monogram" aria-hidden="true"><span>J</span><i>&</i><span>B</span></div>
+      <p class="cover-invite">request the honour of your presence</p>
+      <h1><span id="coverBride">Jisna</span> <em>&</em> <span id="coverGroom">Bilal</span></h1>
+      <div class="cover-date" id="coverDate">18 · 10 · 2026</div>
+      <button class="seal" id="openInvitation" type="button" aria-label="Open invitation">
+        <span class="seal-ring"></span>
+        <span class="seal-initials">J <small>&</small> B</span>
+      </button>
+      <p class="tap-hint">Tap the seal to open</p>
+    </div>
+  </section>
+
+  <main id="invitation" aria-hidden="true">
+    <section class="hero panel">
+      <div class="hero-art-wrap">
+        <img class="hero-art" src="assets/couple-hero.webp" alt="Illustration of Jisna and Bilal in wedding attire">
+        <div class="hero-vignette"></div>
+      </div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">The Nikah of</p>
+        <h2><span id="brideName">Jisna Saleem</span><em>&</em><span id="groomName">Muhammed Bilal</span></h2>
+        <p class="hero-date" id="heroDate">October 18, 2026</p>
+      </div>
+      <a class="scroll-cue" href="#blessing" aria-label="Scroll to invitation">
+        <span>Scroll to celebrate</span><i></i>
+      </a>
+    </section>
+
+    <section class="blessing panel" id="blessing">
+      <div class="ornament reveal" aria-hidden="true">✦</div>
+      <p class="bismillah reveal">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="arabic reveal">الحمد لله الذي بنعمته تتم الصالحات</p>
+      <p class="transliteration reveal">Alhamdulillahilladhi bini'matihi tatimmus salihat</p>
+      <p class="translation reveal">(Praise be to Allah by whose blessings good deeds are completed.)</p>
+      <div class="gold-line reveal"></div>
+      <p class="message reveal" id="invitationMessage">With gratitude to Allah (SWT), we invite you to celebrate our Nikah and seek your presence and heartfelt duas as we begin our journey together.</p>
+    </section>
+
+    <section class="reveal-date panel" id="dateReveal">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Save our date</p>
+        <h2>A beautiful beginning</h2>
+      </div>
+      <div class="scratch-card reveal" id="scratchCard">
+        <div class="date-prize">
+          <span class="date-day">Sunday</span>
+          <strong>18</strong>
+          <span class="date-month">October · 2026</span>
+          <i>11:00 AM</i>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch to reveal the wedding date"></canvas>
+        <div class="scratch-prompt" id="scratchPrompt">
+          <span>✦</span>
+          <b>Scratch to reveal</b>
+          <small>Use your finger</small>
+        </div>
+      </div>
+      <button class="text-button" id="revealButton" type="button">Tap to reveal instead</button>
+    </section>
+
+    <section class="countdown panel">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Until forever</p>
+        <h2>Counting every moment</h2>
+      </div>
+      <div class="countdown-grid reveal" id="countdown" aria-live="polite">
+        <div><strong id="days">000</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section class="portrait-break panel">
+      <div class="portrait-card reveal">
+        <img src="assets/couple-reference.webp" alt="Wedding couple illustration in maroon and black attire" loading="lazy">
+        <div class="portrait-caption">
+          <p>Two souls</p>
+          <h2>One beautiful promise</h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery panel" id="gallery">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>Written in the stars</h2>
+        <p class="section-note">A small glimpse of the journey that brought us here.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-tall reveal"><img src="assets/couple-hero.webp" alt="Illustrated portrait of the couple" loading="lazy"></figure>
+        <figure class="gallery-small reveal"><img src="assets/couple-reference.webp" alt="Couple holding hands in wedding attire" loading="lazy"></figure>
+        <blockquote class="gallery-quote reveal">“And He placed between you affection and mercy.”<cite>— Qur'an 30:21</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="venue panel" id="venue">
+      <div class="venue-card reveal">
+        <div class="venue-topline">The celebration</div>
+        <h2>Join us</h2>
+        <div class="venue-details">
+          <div><span>Date</span><strong id="venueDate">Sunday, October 18, 2026</strong></div>
+          <div><span>Time</span><strong id="venueTime">11:00 AM</strong></div>
+          <div><span>Venue</span><strong id="venueName">Eram International Convention and Exhibition Centre</strong></div>
+        </div>
+        <a class="gold-button" id="mapButton" href="https://maps.app.goo.gl/7JgvixD8xfSchb228" target="_blank" rel="noopener">
+          <span>Open in Maps</span><i aria-hidden="true">↗</i>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-monogram">J <span>&</span> B</div>
+      <p>We cannot wait to celebrate with you</p>
+      <small>18 · 10 · 2026</small>
+    </footer>
+  </main>
+
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="Play or pause music" hidden>
+    <span class="sound-bars"><i></i><i></i><i></i></span>
+    <span class="sound-label">Music</span>
+  </button>
+  <audio id="weddingMusic" loop preload="none">
+    <source src="assets/wedding-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
